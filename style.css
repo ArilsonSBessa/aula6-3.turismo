@@ -1,0 +1,96 @@
+/* =====================================================================
+   O Bootstrap cuida da estrutura, do grid e dos componentes.
+   Este arquivo cuida da IDENTIDADE da Rota Mineira: cores e detalhes.
+   Ele é ligado DEPOIS do Bootstrap, para vencer as disputas de mesma
+   especificidade (cascata).
+   ===================================================================== */
+
+/* ===== Variáveis: a paleta da Rota Mineira ===== */
+:root {
+    --cor-primaria: #315c45;
+    --cor-primaria-escura: #244634;
+    --cor-fundo: #f5f3eb;
+    --cor-texto: #333333;
+    --cor-branca: #ffffff;
+    --cor-destaque: #e9c46a;
+    --fonte-principal: Arial, sans-serif;
+}
+
+/* ===== Base ===== */
+body {
+    font-family: var(--fonte-principal);
+    color: var(--cor-texto);
+    background-color: var(--cor-fundo);
+    line-height: 1.6;
+}
+
+h1,
+h2 {
+    color: var(--cor-primaria);
+    font-weight: 700;
+}
+
+main a:not(.btn) {
+    color: var(--cor-primaria);
+}
+
+/* ===== Barra de navegação ===== */
+.navbar {
+    background-color: var(--cor-primaria);
+}
+
+.navbar-brand {
+    font-weight: 700;
+}
+
+/* A navbar-dark deixa os links semitransparentes: aqui eles ficam brancos */
+.navbar .nav-link {
+    color: var(--cor-branca);
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus,
+.navbar .nav-link.active {
+    color: var(--cor-destaque);
+}
+
+/* ===== Botão primário no verde da Rota Mineira ===== */
+.btn-primary {
+    --bs-btn-bg: var(--cor-primaria);
+    --bs-btn-border-color: var(--cor-primaria);
+    --bs-btn-hover-bg: var(--cor-primaria-escura);
+    --bs-btn-hover-border-color: var(--cor-primaria-escura);
+    --bs-btn-active-bg: var(--cor-primaria-escura);
+    --bs-btn-active-border-color: var(--cor-primaria-escura);
+}
+
+/* ===== Cartões de destino ===== */
+.card {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.card-title {
+    color: var(--cor-primaria);
+    font-weight: 700;
+}
+
+/* As fotos têm proporções diferentes: todas recortadas em 3:2 */
+.card-img-top {
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    height: auto;
+}
+
+/* Foto das páginas de pacote, sem ficar alta demais */
+.foto-pacote {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+}
+
+/* ===== Rodapé ===== */
+footer {
+    background-color: var(--cor-primaria);
+    color: var(--cor-branca);
+}
